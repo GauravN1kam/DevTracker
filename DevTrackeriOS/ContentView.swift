@@ -12,6 +12,7 @@ struct ContentView: View {
         VStack {
             Text("DevTracker")
                 .font(.largeTitle)
+            Text("First screen")
         }
         .padding()
     }
